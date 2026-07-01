@@ -1,0 +1,6 @@
+[
+  { "event": "gtm.js" },
+  { "event": "view_item", "ecommerce": { "currency": "EUR", "value": 14.99, "items": [{ "item_id": "SKU-1", "item_name": "Merino sock" }] } },
+  { "event": "purchase", "ecommerce": { "transaction_id": "T-999", "value": 14.99, "currency": "EUR", "items": [{ "item_id": "SKU-1", "item_name": "Merino sock", "price": 14.99, "quantity": 1 }] } },
+  { "event": "purchase", "ecommerce": { "transaction_id": "T-999", "value": 14.99, "currency": "EUR", "items": [{ "item_id": "SKU-1", "item_name": "Merino sock", "price": 14.99, "quantity": 1 }] } }
+]

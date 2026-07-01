@@ -1,0 +1,13 @@
+{
+  "event": "purchase",
+  "ecommerce": {
+    "transaction_id": "T-12345",
+    "value": 59.98,
+    "currency": "EUR",
+    "coupon": "SUMMER10",
+    "items": [
+      { "item_id": "SKU-1", "item_name": "Merino sock", "price": 14.99, "quantity": 2 },
+      { "item_id": "SKU-2", "item_name": "Wool insole", "price": 30.00, "quantity": 1 }
+    ]
+  }
+}

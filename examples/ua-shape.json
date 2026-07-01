@@ -1,0 +1,11 @@
+{
+  "event": "purchase",
+  "ecommerce": {
+    "purchase": {
+      "actionField": { "id": "T-12345", "revenue": "59.98" },
+      "products": [
+        { "id": "SKU-1", "name": "Merino sock", "price": "14.99", "quantity": 2 }
+      ]
+    }
+  }
+}

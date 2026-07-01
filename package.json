@@ -1,0 +1,49 @@
+{
+  "name": "datalayer-validator",
+  "version": "0.1.0",
+  "description": "Validate GA4 dataLayer ecommerce events against the Google Analytics 4 schema. Catches the mistakes that quietly break purchase tracking.",
+  "type": "module",
+  "bin": {
+    "dlcheck": "bin/dlcheck.js"
+  },
+  "exports": {
+    ".": "./src/validate.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "ga4",
+    "google-analytics",
+    "datalayer",
+    "google-tag-manager",
+    "gtm",
+    "ecommerce",
+    "analytics",
+    "validator",
+    "cli"
+  ],
+  "author": "Freek Kampen <hello@newnorth.nl> (https://freekkampen.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/freekkampen/datalayer-validator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freekkampen/datalayer-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/freekkampen/datalayer-validator/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.7"
+  }
+}
